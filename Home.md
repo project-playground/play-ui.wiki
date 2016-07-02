@@ -1,8 +1,12 @@
 # PLAY UI
 ## I. Development Environment
 ### I-1. Build Env.
-* Webpack
- * [JavaScript 모듈 시스템과 webpack](http://d2.naver.com/helloworld/0239818)
+* 기본 환경 구성
+ * [NPM, Node.JS, Node extension](env-npm-node-extension)
+ * [NGINX](env-nginx)
+ * [Webpack](env-webpack)
+ * [GitHub](env-github)
+  * [JavaScript 모듈 시스템과 webpack](http://d2.naver.com/helloworld/0239818)
 
 ### I-2. Development Std.
 ## II. React.JS
