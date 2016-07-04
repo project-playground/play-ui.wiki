@@ -2,6 +2,7 @@
 ## I. Development Environment
 ### I-1. Build Env.
 * 기본 환경 구성
+ * [계정설정 및 권한](account-permissions)
  * [NPM, Node.JS, Node extension](env-npm-node-extension)
  * [NGINX](env-nginx)
  * [Webpack](env-webpack)
