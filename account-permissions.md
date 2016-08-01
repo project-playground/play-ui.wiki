@@ -11,9 +11,9 @@
 * Collaboration Module Team: collabo
 
 ```
-groupadd ui-comp
-groupadd ui-proto
-groupadd ref-comp
-groupadd serv-repo
-groupadd collabo
+# groupadd ui-comp
+# groupadd ui-proto
+# groupadd ref-comp
+# groupadd serv-repo
+# groupadd collabo
 ```
