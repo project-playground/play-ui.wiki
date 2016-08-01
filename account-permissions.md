@@ -18,4 +18,4 @@
 # groupadd collabo
 ```
 
-Http://we sir.tistory.com/134
+Http://webdir.tistory.com/134
