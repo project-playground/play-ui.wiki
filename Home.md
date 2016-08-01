@@ -1,8 +1,11 @@
 # PLAY UI
 ## I. Development Environment
 ### I-1. Build Env.
-* 기본 환경 구성
+
+* 계정 설정
  * [계정설정 및 권한](account-permissions)
+
+* Application 환경 구성
  * [NPM, Node.JS, Node extension](env-npm-node-extension)
  * [NGINX](env-nginx)
  * [Webpack](env-webpack)
