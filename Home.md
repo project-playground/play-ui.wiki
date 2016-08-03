@@ -8,8 +8,8 @@
 * Application 환경 구성
  * [NPM, Node.JS, Node extension](http://programmingsummaries.tistory.com/374)
  * [Git Client](http://webdir.tistory.com/222)
- * [NGINX](nginx-setting)
- * [Webpack](env-webpack)
+ * [NGINX setting](nginx-setting)
+ * [Gulp & Webpack setting](gulp-webpack-setting)
  * [GitHub](env-github)
  * [JavaScript 모듈 시스템과 webpack](http://d2.naver.com/helloworld/0239818)
 
