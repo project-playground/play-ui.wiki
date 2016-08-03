@@ -10,4 +10,4 @@
 * default root
  * /var/apps/www/playground2016/public_html
 * default logs
- & /var/apps/www/playground2016/logs
+ * /var/apps/www/playground2016/logs
