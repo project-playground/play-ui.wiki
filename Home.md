@@ -8,7 +8,7 @@
 * Application 환경 구성
  * [NPM, Node.JS, Node extension](http://programmingsummaries.tistory.com/374)
  * [Git Client](http://webdir.tistory.com/222)
- * [NGINX](env-nginx)
+ * [NGINX](http://webdir.tistory.com/233)
  * [Webpack](env-webpack)
  * [GitHub](env-github)
  * [JavaScript 모듈 시스템과 webpack](http://d2.naver.com/helloworld/0239818)
