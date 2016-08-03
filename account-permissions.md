@@ -24,7 +24,13 @@
 
 ```
 # gpasswd -a julio playground
+# gpasswd -a chori playground
+# gpasswd -a hyejin playground
 ...
+
+# mkdir /app/public
+# chown nobody:playground /app/public
+# chmod 775 /app/public
 ```
 
 Http://webdir.tistory.com/134
