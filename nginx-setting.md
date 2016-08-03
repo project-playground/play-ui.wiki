@@ -6,7 +6,7 @@
 ## 환경정보
 
 * default conf location
- * /etc/nginx/site-available/default
+ * /etc/nginx/sites-available/default
 * default root
  * /var/apps/www/playground2016/public_html
 * default logs
