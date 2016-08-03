@@ -2,6 +2,13 @@
 
 ## 계정 추가
 
+```
+# adduser julio
+# adduser chori
+# adduser hyejin
+...
+```
+
 ## 그룹 추가
 
 * Playground: playground
