@@ -11,3 +11,12 @@
  * /var/apps/www/playground2016/public_html
 * default logs
  * /var/apps/www/playground2016/logs
+
+## Server start
+
+* server start
+ * service nginx start
+* server stop
+ * service nginx stop
+* server restart
+ * service nginx restart
