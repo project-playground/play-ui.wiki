@@ -4,6 +4,7 @@
 
 ## 그룹 추가
 
+* Playground: playground
 * UI-Component Team: ui-comp
 * UI-Prototype Team: ui-proto
 * Referencing Component Team: ref-comp
@@ -11,11 +12,19 @@
 * Collaboration Module Team: collabo
 
 ```
+# groupadd playground
 # groupadd ui-comp
 # groupadd ui-proto
 # groupadd ref-comp
 # groupadd serv-repo
 # groupadd collabo
+```
+
+## 그룹에 사용자 추가
+
+```
+# gpasswd -a julio playground
+...
 ```
 
 Http://webdir.tistory.com/134
