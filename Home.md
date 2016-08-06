@@ -7,7 +7,7 @@
 
 * Application 환경 구성
  * [NPM, Node.JS, Node extension](http://programmingsummaries.tistory.com/374)
- * [Git Client](http://webdir.tistory.com/222)
+ * [Git Setting & operation](git-setting-operation)
  * [NGINX setting](nginx-setting)
  * [Gulp & Webpack setting](gulp-webpack-setting)
  * [GitHub](env-github)
