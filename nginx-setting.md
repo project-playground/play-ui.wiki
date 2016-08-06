@@ -20,3 +20,7 @@
  * service nginx stop
 * server restart
  * service nginx restart
+
+## Virtual Host Setting
+
+http://webdir.tistory.com/241
