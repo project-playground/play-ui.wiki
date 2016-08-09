@@ -30,7 +30,12 @@ jhjang | 7070
 prostar | 7080
 htjung | 7090
 
-#### Dev Env.
+#### 개발서버별 port
+
+dev type | path | port
+------------ | ------------ | -------------
+homepage | /var/apps/www | 80
+ui-proto | /var/apps/ui-proto | 8000
 
 ## II. React.JS
 * Guide Line
