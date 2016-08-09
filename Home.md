@@ -14,9 +14,23 @@
  * [JavaScript 모듈 시스템과 webpack](http://d2.naver.com/helloworld/0239818)
 
 ### I-2. Development Std.
-* Local Env.
 
-* Dev Env.
+#### 각 Local 계정별 port
+
+account | port
+------------ | -------------
+julio | 7000
+chori | 7010
+hyejin | 7020
+bi_ahn | 7030
+gyunsu | 7040
+jinuk | 7050
+kbw | 7060
+jhjang | 7070
+prostar | 7080
+htjung | 7090
+
+#### Dev Env.
 
 ## II. React.JS
 * Guide Line
