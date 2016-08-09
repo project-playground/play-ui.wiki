@@ -13,6 +13,8 @@
  * [GitHub](env-github)
  * [JavaScript 모듈 시스템과 webpack](http://d2.naver.com/helloworld/0239818)
 
+* Markdown syntax (issue & wiki)
+ * [Markdown syntax](https://guides.github.com/features/mastering-markdown/)
 ### I-2. Development Std.
 
 #### local 개발환경 구축
