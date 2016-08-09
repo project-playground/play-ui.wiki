@@ -15,7 +15,16 @@
 
 ### I-2. Development Std.
 
-#### 각 Local 계정별 port
+#### local 개발환경 구축
+
+1. 개인 계정 폴더 하위에서 git clone
+1. 프로젝트 폴더로 진입
+1. git checkout [개발 브랜치명]
+1. npm install
+1. gulp --port [개인별 port]
+1. http://server-url:[개인별 port]
+
+#### local 계정별 port
 
 account | port
 ------------ | -------------
